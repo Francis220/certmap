@@ -4,7 +4,7 @@ A public tracking tool that shows which U.S. states and jurisdictions are runnin
 
 Built for journalists, researchers, and election officials who need this information aggregated in one place.
 
-**Live site:** [certmap.org](https://certmap.org)
+**Live site:** [[certmap.org](https://certmap.org)](https://certmap.vercel.app/)
 
 ---
 
